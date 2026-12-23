@@ -1,0 +1,31 @@
+backend:
+  name: github
+  repo: sardoels/website-berita
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: "redaksi"
+    label: "Ruang Redaksi"
+    files:
+      - label: "Daftar Berita"
+        name: "berita"
+        file: "data/berita.json"
+        fields:
+          - label: "Artikel Berita"
+            name: "artikel"
+            widget: "list"
+            summary: "{{fields.judul}} ({{fields.kategori}})"
+            fields:
+              - { label: "Judul Berita", name: "judul", widget: "string" }
+              - { label: "Tanggal", name: "tanggal", widget: "datetime" }
+              - { label: "Wartawan", name: "penulis", widget: "string" }
+              - label: "Kategori"
+                name: "kategori"
+                widget: "select"
+                options: ["Nasional", "Daerah", "Hukum & Kriminal", "Ekonomi", "Olahraga", "Opini"]
+              - { label: "Foto Utama", name: "foto", widget: "image", required: false }
+              - { label: "Ringkasan Singkat", name: "ringkasan", widget: "text" }
+              - { label: "Isi Berita", name: "isi", widget: "markdown" }
