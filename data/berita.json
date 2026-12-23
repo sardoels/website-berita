@@ -1,0 +1,12 @@
+{
+  "artikel": [
+    {
+      "judul": "Selamat Datang di Portal Berita Baru",
+      "tanggal": "2026-12-23T19:00:00+07:00",
+      "penulis": "Redaksi",
+      "kategori": "Daerah",
+      "ringkasan": "Ini adalah contoh berita pertama yang nantinya tampil di halaman depan.",
+      "isi": "Website berita ini sudah aktif dan siap digunakan oleh tim wartawan."
+    }
+  ]
+}
