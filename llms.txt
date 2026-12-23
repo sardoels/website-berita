@@ -1,0 +1,16 @@
+# Media Jiwa Langit (MJL)
+
+> Portal berita daring independen di bawah naungan badan hukum PT. Jiwa Langit Abadi (Indonesia). Menyajikan berita nasional, daerah (Bandung Barat, Cimahi, Kota Bandung, Jawa Barat), hukum & kriminal, ekonomi, olahraga, dan opini secara akurat, tajam, serta berimbang.
+
+## Identitas & Kepatuhan
+- Badan Hukum: PT. Jiwa Langit Abadi
+- Pemimpin Perusahaan & Pemimpin Redaksi: Abdul Kholik M.K.G
+- Alamat: Kp. Andir RT 03/RW 14, Desa Padalarang, Kecamatan Padalarang, Kabupaten Bandung Barat, Jawa Barat 40553
+- Kontak Redaksi & Hak Jawab: jiwalangitabadi@gmail.com | WhatsApp 0896-0961-2788
+- Landasan Hukum: UU Nomor 40 Tahun 1999 tentang Pers & Peraturan Dewan Pers Nomor 1/Peraturan-DP/III/2012 (Pedoman Pemberitaan Media Siber)
+
+## Halaman Utama
+- [Beranda](https://mediajiwalangit.web.id/): Kumpulan berita terbaru, headline utama, dan pencarian berita.
+- [Redaksi & Kontak](https://mediajiwalangit.web.id/redaksi.html): Susunan redaksi resmi, profil perusahaan pers, dan uraian UU Pers.
+- [Pedoman Media Siber](https://mediajiwalangit.web.id/pedoman-media-siber.html): Pedoman verifikasi, hak jawab, koreksi, dan pencabutan berita.
+- [Feed Data Berita JSON](https://mediajiwalangit.web.id/data/berita.json): Daftar artikel terstruktur beserta judul, tanggal, penulis, kategori, ringkasan, dan isi.
